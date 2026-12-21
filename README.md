@@ -23,7 +23,7 @@
   
 
 
-### Connect with me
+# Connect with me
 [![Perfil DIO](https://img.shields.io/badge/Dio-000?style=for-the-badge&ogo=dio&logoColor=30A3DC)](https://web.dio.me/users/keranbarbieri?tab=achievements)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=30A3DC)](https://www.linkedin.com/in/keranbarbieri/)
 [![YouTube](https://img.shields.io/badge/-YouTube-000?style=for-the-badge&logo=youTube&logoColor=F80F00)](https://www.youtube.com/@kerandevbr)
@@ -32,29 +32,15 @@
 # Skils
 [![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git&logoColor=f64d27)](https://git-scm.com/doc)
 [![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=ffff)](https://docs.github.com/)
-
-### Programming Languages
-
 ![Java](https://img.shields.io/badge/java-000?style=for-the-badge&logo=openjdk&logoColor=red)
-
-### Libraries and Frameworks
-
-![React](https://img.shields.io/badge/React-000?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Spring](https://img.shields.io/badge/spring-000.svg?style=for-the-badge&logo=spring&logoColor=%236DB33F)
-
-
-
-### Tools
+![React](https://img.shields.io/badge/React-000?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Docker](https://img.shields.io/badge/Docker-000?style=for-the-badge&logo=docker&logoColor=)
 ![Postman](https://img.shields.io/badge/Postman-000.svg?style=for-the-badge&logo=Postman&logoColor=FF6C37)
 ![Intellij](https://img.shields.io/badge/Intellij-000?style=for-the-badge&logo=intellij-idea&logoColor=F02F5B)
 ![VS Code](https://img.shields.io/badge/VS_CODE-000?style=for-the-badge&logo=&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-000?style=for-the-badge&logo=terraform&logoColor=7B42BC)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-000?style=for-the-badge&logo=kubernetes&logoColor=326DE6)
-
-
-### Databases
-
 ![SQL Server](https://img.shields.io/badge/SQL_Server-000?style=for-the-badge&logo=sql)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=for-the-badge&logo=postgresql)
 ![MongoDB](https://img.shields.io/badge/MongoDB-000.svg?style=for-the-badge&logo=mongodb&logoColor=%234ea94b)
