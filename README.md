@@ -8,6 +8,7 @@
     e que, juntos (as), possamos desenvolver nossas habilidades como programadores singulares.
   
 </div>
+
 # Pleased to meet you, I'm **Keran**!
   <div align= "left">
     I have a degree in Systems Analysis and Development, am currently completing an MBA in Software Engineering with AI, and provide career mentoring with a focus on Software Architecture with AI.</br>
