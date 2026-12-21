@@ -1,11 +1,27 @@
+# Muito prazer em conhecê-lo (a), eu sou a Keran!
+<div align= "left">
+    Sou Desenvolvedora back-end usando Java, Spring Boot e Maven.</br>
+    Sou formada em Análise e Desenvolvimento de Sistemas, formanda em MBA de Engenharia de Software com IA e faço mentoria de carreira com foco em Arquitetura de Software com IA.</br>
+    Sou apaixonada por Deus e vejo Ele em tudo ao meu redor.
+    Amo treinar, ler, estudar e tomar café com meus amigos.</br>
+    Espero poder contribuir de alguma forma para o seu aprendizado, <br>
+    e que, juntos (as), possamos desenvolver nossas habilidades como programadores singulares.
+  
+
+</div>
+
+
+
+
+
 # Pleased to meet you, I'm **Keran**!
   <div align= "left">
-    I currently work as a back-end developer using Java, Spring Boot and Maven.</br>
-    I have a degree in Systems Analysis and Development.</br>
-    I'm passionate about divine teachings, I have a dog called Bisteca.</br> 
-    I'm a Crossfter, I love reading, studying and having coffee with my friends.</br>
-    I hope that I can contribute in some way to your learning, <br>
-    and that together we can develop our skills as programmers.
+    I am a back-end developer using Java, Spring Boot and Maven.</br>
+    I have a degree in Systems Analysis and Development, am currently completing an MBA in Software Engineering with AI, and provide career mentoring with a focus on Software Architecture with AI.</br>
+    I am passionate about God and see Him in everything around me.
+    I love working out, reading, studying and having coffee with my friends.</br>
+    I hope to be able to contribute in some way to your learning, <br>
+    and that, together, we can develop our skills as unique programmers.
     <div align= "right" >
     <img src="https://github.com/user-attachments/assets/575eb8eb-76a1-4a10-b40c-d4e12944e9df" width="400px">
     </div>
