@@ -1,25 +1,29 @@
 
-# Muito prazer em conhecê-lo (a), eu sou a **Keran**!
+# Olá, eu sou a **Keran**!
+## Software Engineer | Arquitetura de Software & IA | Java · Spring · Cloud
+
 <div align= "left">
     Sou formada em Análise e Desenvolvimento de Sistemas, formanda em MBA de Engenharia de Software com IA e faço mentoria de carreira com foco em Arquitetura de Software com IA.</br>
+    Atuo com foco em desenvolvimento e arquitetura de soluções escaláveis, unindo boas práticas de engenharia de software com Inteligência Artificial aplicada. Também compartilho conhecimento através de mentorias e criação de conteúdo técnico.
+
+* Backend & Arquitetura: Java, Spring Boot, REST APIs, Microsserviços, Arquitetura com IA
+* Frontend: React, Next.js e TypeScript
+* DevOps, Cloud & IaC: Docker, Kubernetes, Terraform, Git, GitHub
+* Bancos de Dados & Cache: PostgreSQL, SQL Server, MongoDB, Redis.
+
+Sobre mim
     Sou apaixonada por Deus e vejo Ele em tudo ao meu redor.
     Amo treinar, ler, estudar e tomar café com meus amigos.</br>
     Espero poder contribuir de alguma forma para o seu aprendizado, <br>
     e que, juntos (as), possamos desenvolver nossas habilidades como programadores singulares.
-  
-</div>
-
-# Pleased to meet you, I'm **Keran**!
-  <div align= "left">
-    I have a degree in Systems Analysis and Development, am currently completing an MBA in Software Engineering with AI, and provide career mentoring with a focus on Software Architecture with AI.</br>
-    I am passionate about God and see Him in everything around me.
-    I love working out, reading, studying and having coffee with my friends.</br>
-    I hope to be able to contribute in some way to your learning, <br>
-    and that, together, we can develop our skills as unique programmers.
     <div align= "right" >
     <img src="https://github.com/user-attachments/assets/575eb8eb-76a1-4a10-b40c-d4e12944e9df" width="400px">
     </div>
-  </div>
+</div>
+
+
+    
+
   
 
 
