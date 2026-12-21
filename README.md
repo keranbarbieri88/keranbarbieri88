@@ -26,35 +26,22 @@
 ### Connect with me
 [![Perfil DIO](https://img.shields.io/badge/Dio-000?style=for-the-badge&ogo=dio&logoColor=30A3DC)](https://web.dio.me/users/keranbarbieri?tab=achievements)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=30A3DC)](https://www.linkedin.com/in/keranbarbieri/)
-[![Instagram](https://img.shields.io/badge/-Instagram-000?style=for-the-badge&logo=instagram&logoColor=B61A6D)](https://www.instagram.com/ataldakeran/)
-[![YouTube](https://img.shields.io/badge/-YouTube-000?style=for-the-badge&logo=youTube&logoColor=F80F00)](https://www.youtube.com/@ataldakeran)
+[![YouTube](https://img.shields.io/badge/-YouTube-000?style=for-the-badge&logo=youTube&logoColor=F80F00)](https://www.youtube.com/@kerandevbr)
 
 
 # Skils
-
 [![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git&logoColor=f64d27)](https://git-scm.com/doc)
 [![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=ffff)](https://docs.github.com/)
-
-### Markup and Style Languages
-
-![Markdown](https://img.shields.io/badge/Markdown-000?style=for-the-badge&logo=markdown)
-![HTML5](https://img.shields.io/badge/HTML-000?style=for-the-badge&logo=html5&logoColor=e54c21)
-![CSS3](https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css3&logoColor=254bdd)
 
 ### Programming Languages
 
 ![Java](https://img.shields.io/badge/java-000?style=for-the-badge&logo=openjdk&logoColor=red)
-![C#](https://img.shields.io/badge/c--sharp-000?style=for-the-badge&logo=c--sharp&logoColor=3f3085)
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript&logoColor=efd81f)
-![JavaScript](https://img.shields.io/badge/Typescript-000?style=for-the-badge&logo=typescript&logoColor=2f74c0)
 
 ### Libraries and Frameworks
 
 ![React](https://img.shields.io/badge/React-000?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-000?style=for-the-badge&logo=angular&logoColor=red)
-![Bootstrap](https://img.shields.io/badge/boostrap-000?style=for-the-badge&logo=bootstrap&labelColor=000)
 ![Spring](https://img.shields.io/badge/spring-000.svg?style=for-the-badge&logo=spring&logoColor=%236DB33F)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-000?style=for-the-badge&logo=&logoColor=%236DB33F)
+
 
 
 ### Tools
@@ -62,8 +49,6 @@
 ![Postman](https://img.shields.io/badge/Postman-000.svg?style=for-the-badge&logo=Postman&logoColor=FF6C37)
 ![Intellij](https://img.shields.io/badge/Intellij-000?style=for-the-badge&logo=intellij-idea&logoColor=F02F5B)
 ![VS Code](https://img.shields.io/badge/VS_CODE-000?style=for-the-badge&logo=&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-000?style=for-the-badge&logo=visual%20studio&logoColor=white)
-![NotePad++](https://img.shields.io/badge/Notepad++-000.svg?style=for-the-badge&logo=notepad%2B%2B&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-000?style=for-the-badge&logo=terraform&logoColor=7B42BC)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-000?style=for-the-badge&logo=kubernetes&logoColor=326DE6)
 
